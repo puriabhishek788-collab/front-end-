@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Borrow Books - My Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1> My Library</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="borrow.html" class="active">Borrow</a>
+      <a href="newbooks.html">New Arrivals</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-container borrow-form">
+      <h2>Borrow a Book</h2><br>
+      <form action="">
+        <input type="text" placeholder="Your Full Name" required>
+        <input type="text" placeholder="Book Title" required>
+        <input type="text" placeholder="Book ID (if known)" required>
+        <input type="date" placeholder="Borrow Date" required>
+        <input type="date" placeholder="Return Date" required>
+        <button type="submit" class="btn">Submit Request</button>
+      </form>
+      <p>Note: Borrow requests will be approved by the librarian.</p>
+    </section>
+
+    <section class="book-section">
+        <h2 style="margin-top: 1.5rem;">Available Books</h2>
+
+        <div class="book-list">
+
+            <div class="book-card">
+                <h3>Data Structures & Algorithms</h3>
+                <p>Reema Thareja</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Operating Systems</h3>
+                <p>Galvin</p>
+            </div>
+
+            <div class="book-card">
+                <h3>DBMS Concepts</h3>
+                <p>Korth</p>
+            </div>
+
+            <div class="book-card">
+                <h3>C Programming</h3>
+                <p>Dennis Ritchie</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Java - Complete Reference</h3>
+                <p>Herbert Schildt</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Computer Networks</h3>
+                <p>Tanenbaum</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Python Crash Course</h3>
+                <p>Eric Matthes</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Clean Code</h3>
+                <p>Robert C. Martin</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Discrete Mathematics</h3>
+                <p>Rosen</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Artificial Intelligence</h3>
+                <p>Stuart Russell</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Web Development Basics</h3>
+                <p>HTML • CSS • JS</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Cloud Computing</h3>
+                <p>Basics & Concepts</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Cybersecurity Essentials</h3>
+                <p>Beginner Level</p>
+            </div>
+
+            <div class="book-card">
+                <h3>Machine Learning</h3>
+                <p>Tom Mitchell</p>
+            </div>
+
+            <div class="book-card">
+                <h3>OOP with C++</h3>
+                <p>E. Balagurusamy</p>
+            </div>
+
+        </div>
+    </section>
+  </main>
+</body>
+</html>
